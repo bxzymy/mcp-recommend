@@ -2,6 +2,10 @@
 
 A smart MCP (Model Context Protocol) server that provides intelligent recommendations for other MCP servers based on your development needs.
 
+<a href="https://glama.ai/mcp/servers/@bxzymy/mcp-recommend">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@bxzymy/mcp-recommend/badge" alt="Recommender MCP server" />
+</a>
+
 ## Features
 
 - 🔍 **Smart Search**: Find MCP servers using natural language queries
